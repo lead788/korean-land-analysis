@@ -1,6 +1,6 @@
 {
   "name": "korean-land-analysis",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "지번이나 주소로 토지 정보와 필지 입지를 종합 분석하는 Node.js 라이브러리 | Analyze Korean land parcels and site conditions from a lot number or address.",
   "keywords": [
     "korean",
