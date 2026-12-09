@@ -1,0 +1,53 @@
+{
+  "name": "korean-land-analysis",
+  "version": "1.0.0",
+  "description": "지번이나 주소로 토지 정보와 필지 입지를 종합 분석하는 Node.js 라이브러리 | Analyze Korean land parcels and site conditions from a lot number or address.",
+  "keywords": [
+    "korean",
+    "korea",
+    "land-analysis",
+    "parcel-analysis",
+    "site-analysis",
+    "real-estate-data",
+    "토지분석",
+    "필지분석",
+    "입지분석",
+    "토지정보",
+    "지번조회",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/land_info?utm_source=npm&utm_medium=lib&utm_campaign=korean-land-analysis",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-land-analysis.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-land-analysis/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
